@@ -1,0 +1,162 @@
+// ============================================================
+// ARFA Construction - Visual Identity
+// Safe theme: Top Bar + Typography only
+// No overrides on core Odoo components
+// ============================================================
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap');
+
+// --- Brand Colors ---
+$arafa-primary: #2563EB;
+$arafa-secondary: #B45309;
+$arafa-accent: #34D399;
+$arafa-dark: #0F172A;
+$arafa-gray: #64748B;
+$arafa-border: #E2E8F0;
+
+// ============================================================
+// TOP BAR
+// ============================================================
+.arafa-top-bar {
+  background: #FFFFFF;
+  border-bottom: 1px solid $arafa-border;
+  padding: 6px 0;
+  font-size: 0.8125rem;
+  font-family: 'Inter', 'Tajawal', sans-serif;
+  letter-spacing: 0.01em;
+  position: relative;
+  z-index: 1001;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(
+      90deg,
+      $arafa-primary 0%,
+      $arafa-secondary 40%,
+      $arafa-accent 70%,
+      $arafa-primary 100%
+    );
+  }
+
+  .arafa-topbar-left {
+    .arafa-topbar-item {
+      color: $arafa-gray;
+      font-weight: 400;
+
+      i {
+        color: $arafa-primary;
+        font-size: 0.75rem;
+        opacity: 0.8;
+      }
+
+      a {
+        color: $arafa-gray;
+        text-decoration: none;
+        transition: color 0.2s ease;
+
+        &:hover {
+          color: $arafa-primary;
+        }
+      }
+
+      span {
+        color: $arafa-gray;
+      }
+    }
+
+    .arafa-topbar-divider {
+      position: relative;
+      padding-left: 8px;
+      margin-left: 4px;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 1px;
+        height: 14px;
+        background: $arafa-border;
+      }
+    }
+  }
+
+  .arafa-topbar-right {
+    .arafa-social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: transparent;
+      color: $arafa-gray;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      font-size: 0.8125rem;
+
+      &:hover {
+        background: $arafa-primary;
+        color: #FFFFFF;
+        transform: translateY(-1px);
+      }
+
+      &.arafa-social-whatsapp:hover {
+        background: #25D366;
+      }
+    }
+  }
+}
+
+// RTL support for top bar
+html[dir="rtl"] {
+  .arafa-top-bar {
+    .arafa-topbar-right {
+      margin-left: 0 !important;
+      margin-right: auto !important;
+    }
+
+    .arafa-topbar-divider {
+      padding-left: 0;
+      margin-left: 0;
+      padding-right: 8px;
+      margin-right: 4px;
+
+      &::before {
+        left: auto;
+        right: 0;
+      }
+    }
+  }
+}
+
+// ============================================================
+// TYPOGRAPHY ONLY - No layout changes
+// ============================================================
+html[dir="rtl"],
+html[lang="ar"] {
+  body, .o_website_page {
+    font-family: 'Tajawal', 'Inter', sans-serif !important;
+  }
+  h1, h2, h3, h4, h5, h6,
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Tajawal', 'Inter', sans-serif !important;
+  }
+}
+
+html[dir="ltr"],
+html:not([dir="rtl"]):not([lang="ar"]) {
+  body, .o_website_page {
+    font-family: 'Inter', 'Tajawal', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6,
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Inter', 'Tajawal', sans-serif;
+  }
+}

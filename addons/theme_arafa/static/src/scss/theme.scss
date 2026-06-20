@@ -1,0 +1,388 @@
+// ============================================================
+// ARFA Construction - Complete Visual Identity
+// Professional theme with top bar + enhanced header
+// ============================================================
+
+// --- Google Fonts ---
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800;900&display=swap');
+
+// --- Brand Colors ---
+$arafa-primary: #2563EB;
+$arafa-secondary: #B45309;
+$arafa-accent: #34D399;
+$arafa-dark: #0F172A;
+$arafa-light: #F8FAFC;
+$arafa-gray: #64748B;
+$arafa-border: #E2E8F0;
+
+// ============================================================
+// TOP BAR - Elegant pre-header
+// ============================================================
+.arafa-top-bar {
+  background: #FFFFFF;
+  border-bottom: 1px solid $arafa-border;
+  padding: 6px 0;
+  font-size: 0.8125rem;
+  font-family: 'Inter', 'Tajawal', sans-serif;
+  letter-spacing: 0.01em;
+  position: relative;
+  z-index: 1001;
+
+  // Subtle gradient line at the very top
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(
+      90deg,
+      $arafa-primary 0%,
+      $arafa-secondary 40%,
+      $arafa-accent 70%,
+      $arafa-primary 100%
+    );
+  }
+
+  .arafa-topbar-left {
+    .arafa-topbar-item {
+      color: $arafa-gray;
+      font-weight: 400;
+
+      i {
+        color: $arafa-primary;
+        font-size: 0.75rem;
+        opacity: 0.8;
+      }
+
+      a {
+        color: $arafa-gray;
+        text-decoration: none;
+        transition: color 0.2s ease;
+
+        &:hover {
+          color: $arafa-primary;
+        }
+      }
+
+      span {
+        color: $arafa-gray;
+      }
+    }
+
+    .arafa-topbar-divider {
+      position: relative;
+      padding-left: 8px;
+      margin-left: 4px;
+
+      &::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 1px;
+        height: 14px;
+        background: $arafa-border;
+      }
+    }
+  }
+
+  .arafa-topbar-right {
+    .arafa-social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: transparent;
+      color: $arafa-gray;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      font-size: 0.8125rem;
+
+      &:hover {
+        background: $arafa-primary;
+        color: #FFFFFF;
+        transform: translateY(-1px);
+      }
+
+      &.arafa-social-whatsapp:hover {
+        background: #25D366;
+      }
+    }
+  }
+}
+
+// RTL support for top bar
+html[dir="rtl"] {
+  .arafa-top-bar {
+    .arafa-topbar-right {
+      margin-left: 0 !important;
+      margin-right: auto !important;
+    }
+
+    .arafa-topbar-divider {
+      padding-left: 0;
+      margin-left: 0;
+      padding-right: 8px;
+      margin-right: 4px;
+
+      &::before {
+        left: auto;
+        right: 0;
+      }
+    }
+  }
+}
+
+// ============================================================
+// TYPOGRAPHY
+// ============================================================
+html[dir="rtl"],
+html[lang="ar"] {
+  body, .o_website_page {
+    font-family: 'Tajawal', 'Inter', sans-serif !important;
+  }
+  h1, h2, h3, h4, h5, h6,
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Tajawal', 'Inter', sans-serif !important;
+  }
+}
+
+html[dir="ltr"],
+html:not([dir="rtl"]):not([lang="ar"]) {
+  body, .o_website_page {
+    font-family: 'Inter', 'Tajawal', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6,
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Inter', 'Tajawal', sans-serif;
+  }
+}
+
+// ============================================================
+// HEADER / NAVBAR ENHANCEMENTS
+// ============================================================
+#wrapwrap {
+  background-color: #FFFFFF;
+  color: #1E293B;
+  scroll-behavior: smooth;
+
+  // Header container
+  header#top {
+    // Navbar styling
+    .navbar {
+      background: #FFFFFF !important;
+      transition: all 0.3s ease;
+      padding: 0.5rem 0;
+
+      .nav-link {
+        font-family: 'Inter', 'Tajawal', sans-serif;
+        font-weight: 500;
+        font-size: 0.9375rem;
+        color: $arafa-dark !important;
+        padding: 0.75rem 1rem;
+        position: relative;
+        transition: color 0.25s ease;
+
+        &::after {
+          content: '';
+          position: absolute;
+          bottom: 0;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 0;
+          height: 2px;
+          background: $arafa-primary;
+          transition: width 0.3s ease;
+          border-radius: 1px;
+        }
+
+        &:hover, &.active {
+          color: $arafa-primary !important;
+
+          &::after {
+            width: 60%;
+          }
+        }
+      }
+
+      // Brand logo
+      .navbar-brand {
+        padding: 0.25rem 0;
+
+        img {
+          max-height: 45px;
+          transition: transform 0.3s ease;
+        }
+
+        &:hover img {
+          transform: scale(1.03);
+        }
+      }
+    }
+  }
+
+  // ============================================================
+  // BUTTONS
+  // ============================================================
+  .btn-primary {
+    background-color: $arafa-primary;
+    border-color: $arafa-primary;
+    font-weight: 600;
+    padding: 0.625rem 1.5rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    font-family: 'Inter', 'Tajawal', sans-serif;
+
+    &:hover, &:focus {
+      background-color: darken($arafa-primary, 8%);
+      border-color: darken($arafa-primary, 8%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba($arafa-primary, 0.3);
+    }
+  }
+
+  .btn-secondary {
+    background-color: $arafa-secondary;
+    border-color: $arafa-secondary;
+    font-weight: 600;
+    padding: 0.625rem 1.5rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+
+    &:hover, &:focus {
+      background-color: darken($arafa-secondary, 8%);
+      border-color: darken($arafa-secondary, 8%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba($arafa-secondary, 0.3);
+    }
+  }
+
+  // Outline button variant
+  .btn-outline-primary {
+    color: $arafa-primary;
+    border-color: $arafa-primary;
+    border-width: 2px;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: $arafa-primary;
+      color: #FFFFFF;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba($arafa-primary, 0.3);
+    }
+  }
+
+  // ============================================================
+  // CARDS
+  // ============================================================
+  .card {
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    }
+  }
+
+  // ============================================================
+  // LINKS
+  // ============================================================
+  a:not(.btn):not(.nav-link):not(.navbar-brand):not(.arafa-social-link) {
+    color: $arafa-primary;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: darken($arafa-primary, 12%);
+    }
+  }
+
+  // ============================================================
+  // SECTIONS
+  // ============================================================
+  section {
+    padding: 4rem 0;
+  }
+
+  // ============================================================
+  // HERO / BANNER
+  // ============================================================
+  .s_banner, .o_hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+  }
+
+  // ============================================================
+  // FOOTER
+  // ============================================================
+  footer {
+    background-color: $arafa-dark;
+    color: #CBD5E1;
+
+    a {
+      color: #94A3B8;
+      transition: color 0.2s ease;
+
+      &:hover {
+        color: #F8FAFC;
+      }
+    }
+
+    h5, .h5, h6, .h6 {
+      color: #F8FAFC;
+      font-weight: 600;
+    }
+  }
+
+  // ============================================================
+  // FORMS
+  // ============================================================
+  .form-control, .form-select {
+    border-radius: 0.5rem;
+    border-color: $arafa-border;
+    padding: 0.75rem 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    &:focus {
+      border-color: $arafa-primary;
+      box-shadow: 0 0 0 3px rgba($arafa-primary, 0.12);
+    }
+  }
+
+  // ============================================================
+  // ANIMATIONS
+  // ============================================================
+  .o_animate {
+    animation-duration: 0.6s;
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  // ============================================================
+  // CONSTRUCTION BRAND ELEMENTS
+  // ============================================================
+  .arafa-accent-bar {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, $arafa-primary, $arafa-secondary);
+    border-radius: 2px;
+    margin-bottom: 1rem;
+  }
+
+  .arafa-gradient-text {
+    background: linear-gradient(135deg, $arafa-primary, $arafa-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}

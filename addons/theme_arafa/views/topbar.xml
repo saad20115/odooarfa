@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ============================================ -->
+    <!-- Top Bar: Elegant pre-header above navbar     -->
+    <!-- Injected BEFORE the first <nav> in <header>  -->
+    <!-- ============================================ -->
+    <template id="arafa_top_bar"
+              inherit_id="website.layout"
+              name="Arafa Top Bar"
+              priority="50">
+        <xpath expr="//header//nav[1]" position="before">
+            <div id="arafa_top_bar" class="arafa-top-bar d-none d-lg-block">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <!-- Left: Contact Info -->
+                        <div class="col-auto arafa-topbar-left">
+                            <ul class="list-inline mb-0">
+                                <li class="list-inline-item arafa-topbar-item">
+                                    <i class="fa fa-envelope me-1"/>
+                                    <a href="mailto:info@arafa.com">info@arafa.com</a>
+                                </li>
+                                <li class="list-inline-item arafa-topbar-divider"/>
+                                <li class="list-inline-item arafa-topbar-item">
+                                    <i class="fa fa-phone me-1"/>
+                                    <a href="tel:+966500000000" dir="ltr">+966 50 000 0000</a>
+                                </li>
+                                <li class="list-inline-item arafa-topbar-divider"/>
+                                <li class="list-inline-item arafa-topbar-item">
+                                    <i class="fa fa-clock-o me-1"/>
+                                    <span>Sun - Thu: 8:00 AM - 5:00 PM</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Right: Social Links -->
+                        <div class="col-auto ms-auto arafa-topbar-right">
+                            <ul class="list-inline mb-0">
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="Facebook" class="arafa-social-link">
+                                        <i class="fa fa-facebook"/>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="Twitter" class="arafa-social-link">
+                                        <i class="fa fa-twitter"/>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="LinkedIn" class="arafa-social-link">
+                                        <i class="fa fa-linkedin"/>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="Instagram" class="arafa-social-link">
+                                        <i class="fa fa-instagram"/>
+                                    </a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="WhatsApp" class="arafa-social-link arafa-social-whatsapp">
+                                        <i class="fa fa-whatsapp"/>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </template>
+
+</odoo>

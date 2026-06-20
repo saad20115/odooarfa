@@ -1,0 +1,35 @@
+services:
+  db:
+    image: postgres:16
+    container_name: arafa-db-dev
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: odoo
+      POSTGRES_PASSWORD: odoo
+      POSTGRES_DB: postgres
+    volumes:
+      - ./data/dev/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo -d postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  odoo:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: arafa-odoo-dev
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8069:8069"
+      - "8072:8072"
+    volumes:
+      - ./addons:/mnt/extra-addons
+      - ./config/odoo-dev.conf:/etc/odoo/odoo.conf:ro
+      - ./data/dev/odoo:/var/lib/odoo
+    # Use dev=all for hot reloading
+    command: ["-c", "/etc/odoo/odoo.conf", "--dev=all"]

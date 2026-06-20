@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ============================================================ -->
+    <!-- ARFA Construction - Professional Homepage                     -->
+    <!-- Premium light theme with animations and English content       -->
+    <!-- ============================================================ -->
+    <template id="theme_arafa_homepage" inherit_id="website.homepage" name="Arafa Homepage">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="oe_structure oe_empty">
+
+                <!-- ======================================== -->
+                <!-- SECTION 1: HERO                          -->
+                <!-- ======================================== -->
+                <section class="arafa-hero s_cover pt0 pb0" style="min-height: 90vh; position: relative; overflow: hidden; background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);">
+                    <div class="arafa-hero-overlay" style="position: absolute; inset: 0; background: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&amp;q=80') center/cover no-repeat; opacity: 0.25;"></div>
+                    <div class="container position-relative" style="z-index: 2; padding-top: 160px; padding-bottom: 120px;">
+                        <div class="row align-items-center">
+                            <div class="col-lg-7 arafa-fade-up">
+                                <span class="arafa-badge" style="display: inline-block; background: rgba(37,99,235,0.15); color: #60A5FA; padding: 8px 20px; border-radius: 50px; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px;">Since 2005 — Trusted by Thousands</span>
+                                <h1 style="color: #ffffff; font-size: 52px; font-weight: 800; line-height: 1.15; margin-bottom: 24px;">
+                                    Building <span style="color: #2563EB;">Tomorrow's</span><br/>
+                                    Landmarks Today
+                                </h1>
+                                <p style="color: #CBD5E1; font-size: 18px; line-height: 1.8; margin-bottom: 36px; max-width: 540px;">
+                                    We deliver world-class construction, project management, and engineering solutions. From concept to completion — precision, quality, and innovation in every build.
+                                </p>
+                                <div class="d-flex gap-3 flex-wrap">
+                                    <a href="/contactus" class="btn btn-primary btn-lg" style="padding: 14px 36px; font-weight: 600; font-size: 16px; border-radius: 10px;">Start Your Project</a>
+                                    <a href="#services" class="btn" style="padding: 14px 36px; font-weight: 600; font-size: 16px; border-radius: 10px; border: 2px solid rgba(255,255,255,0.3); color: #fff;">Our Services ↓</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-5 d-none d-lg-block arafa-fade-right arafa-delay-2">
+                                <div style="position: relative;">
+                                    <div style="background: linear-gradient(135deg, #2563EB, #34D399); border-radius: 24px; padding: 6px;">
+                                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&amp;q=80" alt="ARFA Construction Project" style="width: 100%; border-radius: 20px; display: block;"/>
+                                    </div>
+                                    <div style="position: absolute; bottom: -20px; left: -20px; background: #ffffff; border-radius: 16px; padding: 20px 28px; box-shadow: 0 20px 60px rgba(0,0,0,0.15);">
+                                        <div style="display: flex; align-items: center; gap: 12px;">
+                                            <div style="width: 48px; height: 48px; background: linear-gradient(135deg, #2563EB, #34D399); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                                                <span style="color: #fff; font-size: 20px; font-weight: 800;">✓</span>
+                                            </div>
+                                            <div>
+                                                <div style="font-size: 22px; font-weight: 800; color: #0F172A;">500+</div>
+                                                <div style="font-size: 13px; color: #64748B;">Projects Completed</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Decorative wave divider -->
+                    <div style="position: absolute; bottom: -2px; left: 0; right: 0; z-index: 3;">
+                        <svg viewBox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: block; width: 100%;">
+                            <path d="M0,60 C360,100 720,0 1080,60 C1260,90 1380,80 1440,60 L1440,100 L0,100Z" fill="#ffffff"/>
+                        </svg>
+                    </div>
+                </section>
+
+                <!-- ======================================== -->
+                <!-- SECTION 2: STATS BAR                     -->
+                <!-- ======================================== -->
+                <section style="background: #ffffff; padding: 60px 0 80px;">
+                    <div class="container">
+                        <div class="row text-center">
+                            <div class="col-6 col-md-3 mb-4 mb-md-0 arafa-fade-up arafa-delay-1">
+                                <div class="arafa-counter" data-target="500" data-suffix="+" style="font-size: 42px; font-weight: 800; color: #2563EB;">0</div>
+                                <div style="font-size: 15px; font-weight: 500; color: #64748B; margin-top: 4px;">Projects Delivered</div>
+                            </div>
+                            <div class="col-6 col-md-3 mb-4 mb-md-0 arafa-fade-up arafa-delay-2">
+                                <div class="arafa-counter" data-target="18" data-suffix="+" style="font-size: 42px; font-weight: 800; color: #B45309;">0</div>
+                                <div style="font-size: 15px; font-weight: 500; color: #64748B; margin-top: 4px;">Years Experience</div>
+                            </div>
+                            <div class="col-6 col-md-3 arafa-fade-up arafa-delay-3">
+                                <div class="arafa-counter" data-target="120" data-suffix="+" style="font-size: 42px; font-weight: 800; color: #34D399;">0</div>
+                                <div style="font-size: 15px; font-weight: 500; color: #64748B; margin-top: 4px;">Expert Engineers</div>
+                            </div>
+                            <div class="col-6 col-md-3 arafa-fade-up arafa-delay-4">
+                                <div class="arafa-counter" data-target="98" data-suffix="%" style="font-size: 42px; font-weight: 800; color: #0F172A;">0</div>
+                                <div style="font-size: 15px; font-weight: 500; color: #64748B; margin-top: 4px;">Client Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======================================== -->
+                <!-- SECTION 3: SERVICES                      -->
+                <!-- ======================================== -->
+                <section id="services" style="background: #F8FAFC; padding: 100px 0;">
+                    <div class="container">
+                        <div class="row justify-content-center text-center mb-5 arafa-fade-up">
+                            <div class="col-lg-7">
+                                <span class="arafa-badge" style="display: inline-block; background: rgba(37,99,235,0.1); color: #2563EB; padding: 6px 18px; border-radius: 50px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px;">What We Do</span>
+                                <h2 style="font-size: 38px; font-weight: 800; color: #0F172A; margin-bottom: 16px;">Comprehensive Construction Solutions</h2>
+                                <p style="font-size: 17px; color: #64748B; line-height: 1.7;">From groundbreaking to ribbon-cutting, we offer a full spectrum of construction and engineering services tailored to your vision.</p>
+                            </div>
+                        </div>
+                        <div class="row g-4">
+                            <!-- Service 1 -->
+                            <div class="col-lg-4 col-md-6 arafa-fade-up arafa-delay-1">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 36px 28px; height: 100%; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9; cursor: default;" class="arafa-hover-lift">
+                                    <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #2563EB, #3B82F6); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                                        <span style="font-size: 26px;">🏗️</span>
+                                    </div>
+                                    <h3 style="font-size: 20px; font-weight: 700; color: #0F172A; margin-bottom: 12px;">General Contracting</h3>
+                                    <p style="font-size: 15px; color: #64748B; line-height: 1.7; margin-bottom: 0;">End-to-end construction of commercial, residential, and industrial projects with certified quality standards.</p>
+                                </div>
+                            </div>
+                            <!-- Service 2 -->
+                            <div class="col-lg-4 col-md-6 arafa-fade-up arafa-delay-2">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 36px 28px; height: 100%; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;" class="arafa-hover-lift">
+                                    <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #B45309, #D97706); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                                        <span style="font-size: 26px;">🏠</span>
+                                    </div>
+                                    <h3 style="font-size: 20px; font-weight: 700; color: #0F172A; margin-bottom: 12px;">Interior Finishing</h3>
+                                    <p style="font-size: 15px; color: #64748B; line-height: 1.7; margin-bottom: 0;">Premium interior and exterior finishing solutions that elevate spaces and exceed client expectations.</p>
+                                </div>
+                            </div>
+                            <!-- Service 3 -->
+                            <div class="col-lg-4 col-md-6 arafa-fade-up arafa-delay-3">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 36px 28px; height: 100%; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;" class="arafa-hover-lift">
+                                    <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #34D399, #10B981); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                                        <span style="font-size: 26px;">📐</span>
+                                    </div>
+                                    <h3 style="font-size: 20px; font-weight: 700; color: #0F172A; margin-bottom: 12px;">Project Management</h3>
+                                    <p style="font-size: 15px; color: #64748B; line-height: 1.7; margin-bottom: 0;">Expert planning, scheduling, and oversight to deliver your project on-time and within budget.</p>
+                                </div>
+                            </div>
+                            <!-- Service 4 -->
+                            <div class="col-lg-4 col-md-6 arafa-fade-up arafa-delay-1">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 36px 28px; height: 100%; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;" class="arafa-hover-lift">
+                                    <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #6366F1, #818CF8); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                                        <span style="font-size: 26px;">🔧</span>
+                                    </div>
+                                    <h3 style="font-size: 20px; font-weight: 700; color: #0F172A; margin-bottom: 12px;">MEP Engineering</h3>
+                                    <p style="font-size: 15px; color: #64748B; line-height: 1.7; margin-bottom: 0;">Mechanical, electrical, and plumbing systems designed and installed by certified engineers.</p>
+                                </div>
+                            </div>
+                            <!-- Service 5 -->
+                            <div class="col-lg-4 col-md-6 arafa-fade-up arafa-delay-2">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 36px 28px; height: 100%; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;" class="arafa-hover-lift">
+                                    <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #EC4899, #F472B6); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                                        <span style="font-size: 26px;">🏙️</span>
+                                    </div>
+                                    <h3 style="font-size: 20px; font-weight: 700; color: #0F172A; margin-bottom: 12px;">Architectural Design</h3>
+                                    <p style="font-size: 15px; color: #64748B; line-height: 1.7; margin-bottom: 0;">Innovative architectural concepts that blend aesthetics, functionality, and structural integrity.</p>
+                                </div>
+                            </div>
+                            <!-- Service 6 -->
+                            <div class="col-lg-4 col-md-6 arafa-fade-up arafa-delay-3">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 36px 28px; height: 100%; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;" class="arafa-hover-lift">
+                                    <div style="width: 56px; height: 56px; background: linear-gradient(135deg, #F59E0B, #FBBF24); border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                                        <span style="font-size: 26px;">🛡️</span>
+                                    </div>
+                                    <h3 style="font-size: 20px; font-weight: 700; color: #0F172A; margin-bottom: 12px;">Safety Consulting</h3>
+                                    <p style="font-size: 15px; color: #64748B; line-height: 1.7; margin-bottom: 0;">Comprehensive health and safety programs ensuring zero-incident worksites across all projects.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======================================== -->
+                <!-- SECTION 4: ABOUT / WHY CHOOSE US         -->
+                <!-- ======================================== -->
+                <section style="background: #ffffff; padding: 100px 0;">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 mb-5 mb-lg-0 arafa-fade-left">
+                                <div style="position: relative;">
+                                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&amp;q=80" alt="ARFA Engineering Team" style="border-radius: 20px; width: 100%; box-shadow: 0 24px 64px rgba(0,0,0,0.1);"/>
+                                    <!-- Floating card -->
+                                    <div style="position: absolute; bottom: -24px; right: -16px; background: #2563EB; color: #fff; border-radius: 16px; padding: 24px 28px; box-shadow: 0 16px 48px rgba(37,99,235,0.3);">
+                                        <div style="font-size: 32px; font-weight: 800;">18+</div>
+                                        <div style="font-size: 14px; opacity: 0.85;">Years of Excellence</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 arafa-fade-right">
+                                <div style="padding-left: 24px;">
+                                    <span class="arafa-badge" style="display: inline-block; background: rgba(37,99,235,0.1); color: #2563EB; padding: 6px 18px; border-radius: 50px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px;">About ARFA</span>
+                                    <h2 style="font-size: 36px; font-weight: 800; color: #0F172A; margin-bottom: 20px;">Engineering Excellence, <br/>Delivered with Integrity</h2>
+                                    <p style="font-size: 16px; color: #64748B; line-height: 1.8; margin-bottom: 28px;">
+                                        ARFA Construction is a leading construction and engineering firm specializing in commercial, residential, and infrastructure projects. With a proven track record of delivering complex projects on time and within budget, we are the trusted partner for clients who demand nothing but the best.
+                                    </p>
+                                    <!-- Feature list -->
+                                    <div class="d-flex align-items-start mb-3">
+                                        <div style="width: 36px; height: 36px; min-width: 36px; background: rgba(52,211,153,0.15); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-right: 16px; margin-top: 2px;">
+                                            <span style="color: #34D399; font-weight: 700;">✓</span>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600; color: #0F172A; margin-bottom: 2px;">On-Time Delivery Guarantee</div>
+                                            <div style="font-size: 14px; color: #94A3B8;">We commit to deadlines and deliver — every single time.</div>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex align-items-start mb-3">
+                                        <div style="width: 36px; height: 36px; min-width: 36px; background: rgba(52,211,153,0.15); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-right: 16px; margin-top: 2px;">
+                                            <span style="color: #34D399; font-weight: 700;">✓</span>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600; color: #0F172A; margin-bottom: 2px;">ISO-Certified Quality Standards</div>
+                                            <div style="font-size: 14px; color: #94A3B8;">Every project meets international quality and safety benchmarks.</div>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex align-items-start mb-4">
+                                        <div style="width: 36px; height: 36px; min-width: 36px; background: rgba(52,211,153,0.15); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-right: 16px; margin-top: 2px;">
+                                            <span style="color: #34D399; font-weight: 700;">✓</span>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600; color: #0F172A; margin-bottom: 2px;">Sustainable &amp; Green Building</div>
+                                            <div style="font-size: 14px; color: #94A3B8;">Eco-conscious construction with LEED-ready practices.</div>
+                                        </div>
+                                    </div>
+                                    <a href="/about-us" class="btn btn-primary" style="padding: 12px 32px; font-weight: 600; border-radius: 10px;">Learn More About Us</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======================================== -->
+                <!-- SECTION 5: FEATURED PROJECTS             -->
+                <!-- ======================================== -->
+                <section style="background: #F8FAFC; padding: 100px 0;">
+                    <div class="container">
+                        <div class="row justify-content-center text-center mb-5 arafa-fade-up">
+                            <div class="col-lg-7">
+                                <span class="arafa-badge" style="display: inline-block; background: rgba(180,83,9,0.1); color: #B45309; padding: 6px 18px; border-radius: 50px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px;">Our Portfolio</span>
+                                <h2 style="font-size: 38px; font-weight: 800; color: #0F172A; margin-bottom: 16px;">Featured Projects</h2>
+                                <p style="font-size: 17px; color: #64748B; line-height: 1.7;">A showcase of our finest work — delivering iconic structures across commercial, residential, and infrastructure sectors.</p>
+                            </div>
+                        </div>
+                        <div class="row g-4">
+                            <!-- Project 1 -->
+                            <div class="col-lg-6 arafa-fade-up arafa-delay-1">
+                                <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.08);" class="arafa-hover-lift">
+                                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&amp;q=80" alt="Commercial Tower Project" style="width: 100%; height: 380px; object-fit: cover; display: block;"/>
+                                    <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(0deg, rgba(15,23,42,0.9) 0%, transparent 100%); padding: 32px;">
+                                        <span style="display: inline-block; background: #2563EB; color: #fff; padding: 4px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; margin-bottom: 10px;">Commercial</span>
+                                        <h3 style="color: #fff; font-size: 22px; font-weight: 700; margin-bottom: 4px;">Azure Business Tower</h3>
+                                        <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 0;">35-story mixed-use tower with modern office spaces and retail podium.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 2 -->
+                            <div class="col-lg-6 arafa-fade-up arafa-delay-2">
+                                <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.08);" class="arafa-hover-lift">
+                                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&amp;q=80" alt="Residential Villa Complex" style="width: 100%; height: 380px; object-fit: cover; display: block;"/>
+                                    <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(0deg, rgba(15,23,42,0.9) 0%, transparent 100%); padding: 32px;">
+                                        <span style="display: inline-block; background: #B45309; color: #fff; padding: 4px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; margin-bottom: 10px;">Residential</span>
+                                        <h3 style="color: #fff; font-size: 22px; font-weight: 700; margin-bottom: 4px;">Palm Hills Villas</h3>
+                                        <p style="color: #CBD5E1; font-size: 14px; margin-bottom: 0;">Luxury residential compound with 48 premium villas and landscaped gardens.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 3 -->
+                            <div class="col-lg-4 arafa-fade-up arafa-delay-1">
+                                <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.08);" class="arafa-hover-lift">
+                                    <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=500&amp;q=80" alt="Infrastructure Project" style="width: 100%; height: 280px; object-fit: cover; display: block;"/>
+                                    <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(0deg, rgba(15,23,42,0.9) 0%, transparent 100%); padding: 24px;">
+                                        <span style="display: inline-block; background: #34D399; color: #0F172A; padding: 4px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; margin-bottom: 8px;">Infrastructure</span>
+                                        <h3 style="color: #fff; font-size: 18px; font-weight: 700; margin-bottom: 0;">Highway Bridge Extension</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 4 -->
+                            <div class="col-lg-4 arafa-fade-up arafa-delay-2">
+                                <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.08);" class="arafa-hover-lift">
+                                    <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=500&amp;q=80" alt="Hospital Project" style="width: 100%; height: 280px; object-fit: cover; display: block;"/>
+                                    <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(0deg, rgba(15,23,42,0.9) 0%, transparent 100%); padding: 24px;">
+                                        <span style="display: inline-block; background: #6366F1; color: #fff; padding: 4px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; margin-bottom: 8px;">Healthcare</span>
+                                        <h3 style="color: #fff; font-size: 18px; font-weight: 700; margin-bottom: 0;">Central Medical Complex</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Project 5 -->
+                            <div class="col-lg-4 arafa-fade-up arafa-delay-3">
+                                <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.08);" class="arafa-hover-lift">
+                                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&amp;q=80" alt="Office Park" style="width: 100%; height: 280px; object-fit: cover; display: block;"/>
+                                    <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(0deg, rgba(15,23,42,0.9) 0%, transparent 100%); padding: 24px;">
+                                        <span style="display: inline-block; background: #F59E0B; color: #0F172A; padding: 4px 14px; border-radius: 6px; font-size: 12px; font-weight: 600; text-transform: uppercase; margin-bottom: 8px;">Corporate</span>
+                                        <h3 style="color: #fff; font-size: 18px; font-weight: 700; margin-bottom: 0;">Innovation Business Park</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center mt-5 arafa-fade-up">
+                            <a href="/contactus" class="btn btn-outline-primary" style="padding: 12px 32px; font-weight: 600; border-radius: 10px;">View All Projects →</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======================================== -->
+                <!-- SECTION 6: VIDEO SHOWCASE                -->
+                <!-- ======================================== -->
+                <section style="background: #ffffff; padding: 100px 0;">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 arafa-fade-left">
+                                <span class="arafa-badge" style="display: inline-block; background: rgba(37,99,235,0.1); color: #2563EB; padding: 6px 18px; border-radius: 50px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px;">See Us in Action</span>
+                                <h2 style="font-size: 36px; font-weight: 800; color: #0F172A; margin-bottom: 20px;">Watch How We Build<br/>the Future</h2>
+                                <p style="font-size: 16px; color: #64748B; line-height: 1.8; margin-bottom: 28px;">
+                                    From foundation to finishing, our construction process is powered by cutting-edge technology, rigorous quality checks, and a passionate team of engineers. See our workflow in action.
+                                </p>
+                                <div class="d-flex gap-4 mb-4">
+                                    <div>
+                                        <div style="font-size: 28px; font-weight: 800; color: #2563EB;">100%</div>
+                                        <div style="font-size: 13px; color: #94A3B8;">Safety Record</div>
+                                    </div>
+                                    <div style="width: 1px; background: #E2E8F0;"></div>
+                                    <div>
+                                        <div style="font-size: 28px; font-weight: 800; color: #B45309;">24/7</div>
+                                        <div style="font-size: 13px; color: #94A3B8;">Project Monitoring</div>
+                                    </div>
+                                    <div style="width: 1px; background: #E2E8F0;"></div>
+                                    <div>
+                                        <div style="font-size: 28px; font-weight: 800; color: #34D399;">ISO</div>
+                                        <div style="font-size: 13px; color: #94A3B8;">9001 Certified</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 arafa-fade-right arafa-delay-2">
+                                <div style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 24px 64px rgba(0,0,0,0.12);">
+                                    <iframe width="100%" height="340" src="https://www.youtube.com/embed/gXHPFi4isLk" title="Construction Process" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" style="border-radius: 20px; display: block;"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======================================== -->
+                <!-- SECTION 7: TESTIMONIALS                  -->
+                <!-- ======================================== -->
+                <section style="background: #F8FAFC; padding: 100px 0;">
+                    <div class="container">
+                        <div class="row justify-content-center text-center mb-5 arafa-fade-up">
+                            <div class="col-lg-7">
+                                <span class="arafa-badge" style="display: inline-block; background: rgba(52,211,153,0.1); color: #059669; padding: 6px 18px; border-radius: 50px; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px;">Testimonials</span>
+                                <h2 style="font-size: 38px; font-weight: 800; color: #0F172A;">What Our Clients Say</h2>
+                            </div>
+                        </div>
+                        <div class="row g-4">
+                            <!-- Testimonial 1 -->
+                            <div class="col-lg-4 arafa-fade-up arafa-delay-1">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 32px; height: 100%; box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;">
+                                    <div style="display: flex; gap: 4px; margin-bottom: 16px;">
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                    </div>
+                                    <p style="font-size: 15px; color: #475569; line-height: 1.8; font-style: italic; margin-bottom: 24px;">
+                                        "ARFA transformed our vision into a stunning commercial complex. Their attention to detail and commitment to timelines was outstanding. Truly a world-class team."
+                                    </p>
+                                    <div class="d-flex align-items-center">
+                                        <div style="width: 48px; height: 48px; background: linear-gradient(135deg, #2563EB, #3B82F6); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 14px;">
+                                            <span style="color: #fff; font-weight: 700; font-size: 18px;">A</span>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600; color: #0F172A; font-size: 15px;">Ahmed Al-Rashid</div>
+                                            <div style="font-size: 13px; color: #94A3B8;">CEO, Rashid Developments</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Testimonial 2 -->
+                            <div class="col-lg-4 arafa-fade-up arafa-delay-2">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 32px; height: 100%; box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;">
+                                    <div style="display: flex; gap: 4px; margin-bottom: 16px;">
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                    </div>
+                                    <p style="font-size: 15px; color: #475569; line-height: 1.8; font-style: italic; margin-bottom: 24px;">
+                                        "We partnered with ARFA for our hospital expansion project. The professionalism, safety standards, and quality of work exceeded all our expectations."
+                                    </p>
+                                    <div class="d-flex align-items-center">
+                                        <div style="width: 48px; height: 48px; background: linear-gradient(135deg, #B45309, #D97706); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 14px;">
+                                            <span style="color: #fff; font-weight: 700; font-size: 18px;">S</span>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600; color: #0F172A; font-size: 15px;">Sarah Mitchell</div>
+                                            <div style="font-size: 13px; color: #94A3B8;">Director, MedCity Healthcare</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Testimonial 3 -->
+                            <div class="col-lg-4 arafa-fade-up arafa-delay-3">
+                                <div style="background: #ffffff; border-radius: 16px; padding: 32px; height: 100%; box-shadow: 0 4px 20px rgba(0,0,0,0.04); border: 1px solid #F1F5F9;">
+                                    <div style="display: flex; gap: 4px; margin-bottom: 16px;">
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                        <span style="color: #F59E0B; font-size: 18px;">★</span>
+                                    </div>
+                                    <p style="font-size: 15px; color: #475569; line-height: 1.8; font-style: italic; margin-bottom: 24px;">
+                                        "From the architectural design to the final handover, ARFA delivered our dream villa with impeccable craftsmanship. Highly recommended for any scale of project."
+                                    </p>
+                                    <div class="d-flex align-items-center">
+                                        <div style="width: 48px; height: 48px; background: linear-gradient(135deg, #34D399, #10B981); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 14px;">
+                                            <span style="color: #fff; font-weight: 700; font-size: 18px;">K</span>
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600; color: #0F172A; font-size: 15px;">Khalid Nasser</div>
+                                            <div style="font-size: 13px; color: #94A3B8;">Owner, Nasser Properties</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ======================================== -->
+                <!-- SECTION 8: CTA BANNER                    -->
+                <!-- ======================================== -->
+                <section style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); padding: 100px 0; position: relative; overflow: hidden;">
+                    <!-- Decorative circles -->
+                    <div style="position: absolute; top: -80px; right: -80px; width: 300px; height: 300px; background: rgba(37,99,235,0.08); border-radius: 50%;"></div>
+                    <div style="position: absolute; bottom: -60px; left: -60px; width: 200px; height: 200px; background: rgba(52,211,153,0.08); border-radius: 50%;"></div>
+                    <div class="container position-relative" style="z-index: 2;">
+                        <div class="row justify-content-center text-center arafa-fade-up">
+                            <div class="col-lg-8">
+                                <h2 style="font-size: 40px; font-weight: 800; color: #ffffff; margin-bottom: 20px;">Ready to Build Something Extraordinary?</h2>
+                                <p style="font-size: 18px; color: #94A3B8; line-height: 1.7; margin-bottom: 36px;">Get a free consultation with our engineering team. Let us turn your vision into a landmark.</p>
+                                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                                    <a href="/contactus" class="btn btn-primary btn-lg" style="padding: 16px 40px; font-weight: 600; font-size: 17px; border-radius: 12px;">Get Free Consultation</a>
+                                    <a href="tel:+966500000000" class="btn" style="padding: 16px 40px; font-weight: 600; font-size: 17px; border-radius: 12px; border: 2px solid rgba(255,255,255,0.2); color: #fff;">📞 Call Us Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </xpath>
+    </template>
+</odoo>
