@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ============================================ -->
+    <!-- 1. Remove "Powered by Odoo" from footer      -->
+    <!-- ============================================ -->
+    <template id="remove_brand_promotion"
+              inherit_id="web.brand_promotion"
+              name="Remove Brand Promotion">
+        <xpath expr="//div[@class='o_brand_promotion']" position="replace">
+            <div class="o_brand_promotion"/>
+        </xpath>
+    </template>
+
+    <!-- ============================================ -->
+    <!-- 2. Remove Odoo generator meta tag             -->
+    <!-- ============================================ -->
+    <template id="remove_odoo_meta_generator"
+              inherit_id="website.layout"
+              name="Remove Odoo Generator Meta">
+        <xpath expr="//meta[@name='generator']" position="replace"/>
+    </template>
+
+</odoo>

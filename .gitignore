@@ -1,0 +1,44 @@
+# === Data & Database ===
+data/
+backups/
+
+# === Broken/Unfinished Modules ===
+addons/arafa_website/
+addons/theme_arafa/
+
+# === Sensitive Config (has passwords) ===
+config/odoo-dev.conf
+config/odoo-staging.conf
+.env
+.env.*
+
+# === Docker (not used in production) ===
+docker/
+docker-compose*.yml
+Dockerfile
+
+# === Large Binary Files ===
+*.deb
+*.png
+*.jpg
+*.jpeg
+
+# === VPS Deploy Scripts (local only) ===
+vps_deploy/
+
+# === Python Cache ===
+__pycache__/
+*.pyc
+*.pyo
+
+# === IDE ===
+.vscode/
+.idea/
+
+# === OS ===
+Thumbs.db
+.DS_Store
+
+# === Temp Files ===
+*.log
+*.tmp

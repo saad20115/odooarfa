@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- ============================================ -->
+    <!-- 1. Replace Backend Window Title               -->
+    <!--    Changes "Odoo" default to "Arafa"          -->
+    <!-- ============================================ -->
+    <template id="remove_backend_brand"
+              inherit_id="web.layout"
+              name="Remove Backend Odoo Title">
+        <xpath expr="//title[@t-esc]" position="attributes">
+            <attribute name="t-esc">title or 'Arafa Construction'</attribute>
+        </xpath>
+    </template>
+
+</odoo>
